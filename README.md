@@ -1,18 +1,14 @@
-## Getting Started
+# POO em Java — início dos estudos
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Repositório introdutório criado para estudar Java e programação orientada a objetos. O estado atual contém a classe `OrientadaObjetos` com um programa inicial de console (`Hello, World!`).
 
-## Folder Structure
+## Executar
 
-The workspace contains two folders by default, where:
+Com o JDK instalado, na raiz do projeto:
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+```sh
+javac -d build src/OrientadaObjetos.java
+java -cp build OrientadaObjetos
+```
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+Este é um registro de aprendizagem, não uma aplicação completa.
